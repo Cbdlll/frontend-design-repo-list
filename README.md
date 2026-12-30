@@ -17,6 +17,7 @@ A curated list of open-source repositories for frontend design, UI components, m
 | Project | Category | Highlights | Repository |
 | :--- | :--- | :--- | :--- |
 | **Radix Primitives** | 🧱 Enterprise UI Primitives | Unstyled, accessible UI component primitives for building high-quality design systems and web apps. | [radix-ui/primitives](https://github.com/radix-ui/primitives) |
+| **affectUI** | 🧩 React & AI Agent UI | 300+ tasteful React components — including AI agent trees, tool calls, traces, handoffs, and approvals — installable one file at a time via shadcn or MCP. | [flohoeller/affectui](https://github.com/flohoeller/affectui) |
 | **Magic UI** | 🪄 Advanced UI & Micro-Interactions | Ready-to-use animated components and polished micro-interactions (copy buttons, progress bars, and visual effects) for design engineers. | [magicuidesign/magicui](https://github.com/magicuidesign/magicui) |
 | **Animate UI** | 🔘 Switches & Buttons | Animated component distribution with built-in switch bounce, button loading/done states, and reliably centered icons. | [imskyleen/animate-ui](https://github.com/imskyleen/animate-ui) |
 | **React Bits** | ✨ Text & Backgrounds | Character-by-character heading entrances paired with subtle, slow-moving backgrounds that keep text legible. | [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) |
