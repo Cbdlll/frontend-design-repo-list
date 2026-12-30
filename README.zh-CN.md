@@ -2,7 +2,7 @@
 
 [English](./README.md) | **中文**
 
-精选 44 个前端设计开源仓库，涵盖 UI 组件、动效引擎、专项交互、3D 与 WebGL、字体配色素材、数据可视化、AI 设计技能及设计转代码工具。
+精选 42 个前端设计开源仓库，涵盖 UI 组件、动效引擎、专项交互、3D 与 WebGL、字体配色素材、数据可视化与 AI 设计技能。
 
 ## 目录
 
@@ -12,8 +12,7 @@
 - [3D 与 WebGL 场景工具](#3d-与-webgl-场景工具)（3）
 - [字体、配色、背景与图标](#字体配色背景与图标)（7）
 - [数据可视化](#数据可视化)（1）
-- [AI 设计与动效技能](#ai-设计与动效技能)（12）
-- [设计智能体与设计转代码工具](#设计智能体与设计转代码工具)（3）
+- [AI 设计与动效技能](#ai-设计与动效技能)（13）
 
 ## UI 组件与视觉动效
 
@@ -90,11 +89,4 @@
 | **motion-skills** | 🎬 动态图形与视频 | 56 项开源 Agent 技能，教智能体制作动态图形、动态排版、WebGL 与视频 | [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) |
 | **scroll-craft** | 📜 滚动驱动网站 | 由智能体打造高端、沉浸式滚动驱动网站的 Agent Skill | [nateherkai/scroll-craft](https://github.com/nateherkai/scroll-craft) |
 | **animate** | 🎵 节拍同步程序化动画 | 面向 Claude Code 的任意风格程序化动画，可按节拍与音乐精准同步 | [cth9191/animate](https://github.com/cth9191/animate) |
-
-## 设计智能体与设计转代码工具
-
-| 项目 | 分类 | 亮点 | 仓库 |
-| :--- | :--- | :--- | :--- |
-| **Superdesign** | 🤖 产品设计智能体 | 开源 AI 产品设计智能体 | [superdesigndev/superdesign](https://github.com/superdesigndev/superdesign) |
-| **Figma to Code** | 🔄 设计转代码 | 将 Figma 设计稿转换为响应式 HTML、Tailwind、Flutter 或 SwiftUI 代码 | [bernaferrari/FigmaToCode](https://github.com/bernaferrari/FigmaToCode) |
-| **App Store Screenshots** | 📱 AI 应用商店截图 | 用 AI 端到端制作 App Store 应用商店截图 | [ParthJadhav/app-store-screenshots](https://github.com/ParthJadhav/app-store-screenshots) |
+| **App Store Screenshots** | 📱 应用商店截图技能 | Agent Skill，由编程智能体生成 Next.js 连贯画布编辑器，用于制作并导出 App Store / Google Play 宣传截图 | [ParthJadhav/app-store-screenshots](https://github.com/ParthJadhav/app-store-screenshots) |
