@@ -2,17 +2,18 @@
 
 **English** | [中文](./README.zh-CN.md)
 
-A curated list of 42 open-source repositories covering frontend UI components, animation & motion, interactions, 3D/WebGL, typography & visual assets, data visualization, and AI design skills.
+A curated list of 41 open-source repositories for frontend design — separated cleanly into **Frontend Libraries & Assets (27)** and **AI Agent Skills (14)**.
 
 ## Contents
 
-- [UI Components & Visual Effects](#ui-components--visual-effects) (10)
-- [Animation & Motion Engines](#animation--motion-engines) (4)
-- [Interactions & Utilities](#interactions--utilities) (4)
-- [3D, WebGL & Scene Tools](#3d-webgl--scene-tools) (3)
-- [Typography, Colors, Patterns & Icons](#typography-colors-patterns--icons) (7)
-- [Data Visualization](#data-visualization) (1)
-- [AI Design & Motion Skills](#ai-design--motion-skills) (13)
+- **Frontend Libraries & Assets (27)**
+  - [UI Components & Visual Effects](#ui-components--visual-effects) (11)
+  - [Specialized Interaction Components](#specialized-interaction-components) (4)
+  - [Animation & Motion Engines](#animation--motion-engines) (4)
+  - [Data Visualization](#data-visualization) (1)
+  - [Typography, Colors, Patterns & Icons](#typography-colors-patterns--icons) (7)
+- **AI Coding Agent Skills (14)**
+  - [AI Agent Skills](#ai-agent-skills) (14)
 
 ## UI Components & Visual Effects
 
@@ -26,8 +27,18 @@ A curated list of 42 open-source repositories covering frontend UI components, a
 | **Animate UI** | 🔘 Switches & Buttons | Animated component distribution with built-in switch bounce, button loading/done states, and reliably centered icons. | [imskyleen/animate-ui](https://github.com/imskyleen/animate-ui) |
 | **React Bits** | ✨ Text & Backgrounds | Character-by-character heading entrances paired with subtle, slow-moving backgrounds that keep text legible. | [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) |
 | **Canvas UI** | 🖼️ HTML + WebGL | Creative canvas components running live WebGL effects directly over real HTML (React, Vue, Svelte, vanilla). | [DavidHDev/canvas-ui](https://github.com/DavidHDev/canvas-ui) |
+| **ThreeUI** | 🧊 Interactive Three.js UI | Open-source catalog of live, interactive Three.js components with complete source code. | [MengTo/threeui](https://github.com/MengTo/threeui) |
 | **Liquid Glass React** | 🧊 Liquid Glass | Lens-edge refraction bends underlying text for an instant Apple-style Liquid Glass look. | [rdev/liquid-glass-react](https://github.com/rdev/liquid-glass-react) |
 | **NumberFlow** | 🔢 Animated Numbers | Digit-by-digit rolling transitions for progress rings and counters with steadily aligned percent signs. | [barvian/number-flow](https://github.com/barvian/number-flow) |
+
+## Specialized Interaction Components
+
+| Project | Category | Highlights | Repository |
+| :--- | :--- | :--- | :--- |
+| **dnd kit** | ✋ Drag & Drop Sorting | Modern drag-and-drop toolkit where adjacent items make room proactively as you drag a card and settle naturally on drop. | [clauderic/dnd-kit](https://github.com/clauderic/dnd-kit) |
+| **react-dropzone** | 📂 File Drag & Drop | Simple HTML5 drag-and-drop file upload zone hook/component for React. | [react-dropzone/react-dropzone](https://github.com/react-dropzone/react-dropzone) |
+| **cmdk** | ⌘ Global Command Menu | Fast, composable, unstyled command palette (`⌘K`) React component. | [dip/cmdk](https://github.com/dip/cmdk) |
+| **react-toggle-dark-mode** | 🌗 Animated Theme Toggle | Sleek animated dark mode toggle button for React. | [JoseRFelix/react-toggle-dark-mode](https://github.com/JoseRFelix/react-toggle-dark-mode) |
 
 ## Animation & Motion Engines
 
@@ -38,22 +49,11 @@ A curated list of 42 open-source repositories covering frontend UI components, a
 | **Morphicons** | 🔀 Icon Morphing | Universal spring-physics morphing from any stroke-based icon into any other (~7 KB gzip, zero dependencies). | [guillermolg00/morphicons](https://github.com/guillermolg00/morphicons) |
 | **Bézier Easing** | 📈 Cubic-Bézier Easing | Tune two curve control points to dial in exact acceleration and deceleration curves. | [gre/bezier-easing](https://github.com/gre/bezier-easing) |
 
-## Interactions & Utilities
+## Data Visualization
 
 | Project | Category | Highlights | Repository |
 | :--- | :--- | :--- | :--- |
-| **dnd kit** | ✋ Drag & Drop Sorting | Modern drag-and-drop toolkit where adjacent items make room proactively as you drag a card and settle naturally on drop. | [clauderic/dnd-kit](https://github.com/clauderic/dnd-kit) |
-| **react-dropzone** | 📂 File Drag & Drop | Simple HTML5 drag-and-drop file upload zone hook/component for React. | [react-dropzone/react-dropzone](https://github.com/react-dropzone/react-dropzone) |
-| **cmdk** | ⌘ Global Command Menu | Fast, composable, unstyled command palette (`⌘K`) React component. | [dip/cmdk](https://github.com/dip/cmdk) |
-| **react-toggle-dark-mode** | 🌗 Animated Theme Toggle | Sleek animated dark mode toggle button for React. | [JoseRFelix/react-toggle-dark-mode](https://github.com/JoseRFelix/react-toggle-dark-mode) |
-
-## 3D, WebGL & Scene Tools
-
-| Project | Category | Highlights | Repository |
-| :--- | :--- | :--- | :--- |
-| **ThreeUI** | 🧊 Interactive Three.js UI | Open-source catalog of live, interactive Three.js components with complete source code. | [MengTo/threeui](https://github.com/MengTo/threeui) |
-| **CozyClay** | 🎥 Browser 3D Scene Editor | Browser-based Three.js 3D environment (with built-in MCP server) to block scenes, pose characters, and plan camera moves. | [HaD0Yun/CozyClay](https://github.com/HaD0Yun/CozyClay) |
-| **3dviz-pro-max** | 🌐 AI 3D Scene Skill | Agent skill turning an idea into a Three.js or Blender 3D visualization scene. | [viettranx/3dviz-pro-max](https://github.com/viettranx/3dviz-pro-max) |
+| **Apache ECharts** | 📊 Data Visualization | Powerful, interactive charting and data visualization library for the browser. | [apache/echarts](https://github.com/apache/echarts) |
 
 ## Typography, Colors, Patterns & Icons
 
@@ -67,15 +67,11 @@ A curated list of 42 open-source repositories covering frontend UI components, a
 | **Pattern Craft** | 🕸️ Background Patterns | Copy-and-paste modern CSS and Tailwind background patterns and gradients. | [megh-bari/pattern-craft](https://github.com/megh-bari/pattern-craft) |
 | **Fluent Emoji** | 😊 3D Open-Source Emojis | Microsoft's open-source collection of friendly, modern 3D emojis. | [microsoft/fluentui-emoji](https://github.com/microsoft/fluentui-emoji) |
 
-## Data Visualization
+## AI Agent Skills
 
-| Project | Category | Highlights | Repository |
-| :--- | :--- | :--- | :--- |
-| **Apache ECharts** | 📊 Data Visualization | Powerful, interactive charting and data visualization library for the browser. | [apache/echarts](https://github.com/apache/echarts) |
+Installable `SKILL.md` / plugin packages for coding agents (Claude Code, Codex, Cursor, etc.) covering UI design taste, anti-slop review, motion, scroll, 3D scenes, and marketing assets.
 
-## AI Design & Motion Skills
-
-| Project | Category | Highlights | Repository |
+| Project | Focus | Highlights | Repository |
 | :--- | :--- | :--- | :--- |
 | **Anthropic Skills** | 🏛️ Official Agent Skills | Anthropic's official public repository of Agent Skills. | [anthropics/skills](https://github.com/anthropics/skills) |
 | **impeccable** | 🔍 Self-Review & Audit | Design vocabulary for coding agents to steer, critique, audit, and catch AI slop before shipping. | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) |
@@ -89,4 +85,5 @@ A curated list of 42 open-source repositories covering frontend UI components, a
 | **motion-skills** | 🎬 Motion Graphics & Video | 56 open-source skills teaching AI agents to produce motion graphics, kinetic typography, WebGL, and videos. | [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) |
 | **scroll-craft** | 📜 Scroll-Driven Sites | Agent skill for crafting premium, immersive, scroll-driven websites. | [nateherkai/scroll-craft](https://github.com/nateherkai/scroll-craft) |
 | **animate** | 🎵 Beat-Synced Procedural Animation | Procedural animation in any style for Claude Code, synced on the beat to your music. | [cth9191/animate](https://github.com/cth9191/animate) |
-| **App Store Screenshots** | 📱 App Store Screenshot Skill | Agent skill that scaffolds a Next.js connected-canvas editor to generate and export App Store & Google Play marketing screenshots. | [ParthJadhav/app-store-screenshots](https://github.com/ParthJadhav/app-store-screenshots) |
+| **3dviz-pro-max** | 🌐 3D Scene Visualization | Agent skill turning an idea into a Three.js or Blender 3D visualization scene. | [viettranx/3dviz-pro-max](https://github.com/viettranx/3dviz-pro-max) |
+| **App Store Screenshots** | 📱 App Store Screenshots | Agent skill that scaffolds a Next.js connected-canvas editor to generate and export App Store & Google Play marketing screenshots. | [ParthJadhav/app-store-screenshots](https://github.com/ParthJadhav/app-store-screenshots) |
