@@ -2,7 +2,7 @@
 
 **English** | [中文](./README.zh-CN.md)
 
-A curated list of open-source repositories for frontend design, UI components, motion, interactions, and data visualization.
+A curated list of open-source repositories for frontend design, UI components, motion, interactions, data visualization, and AI design skills.
 
 ## Animation & Motion Engines
 
@@ -38,3 +38,17 @@ A curated list of open-source repositories for frontend design, UI components, m
 | Project | Category | Highlights | Repository |
 | :--- | :--- | :--- | :--- |
 | **Apache ECharts** | 📊 Data Visualization | Powerful, interactive charting and data visualization library for the browser. | [apache/echarts](https://github.com/apache/echarts) |
+
+## AI Design Skills & Anti-Slop Guidelines
+
+| Project | Category | Highlights | Repository |
+| :--- | :--- | :--- | :--- |
+| **design-anti-slop** | 📐 Layout Structure | Claude skill focused on layout structure to keep AI-generated interfaces from looking generic. | [prathameshagrawal/design-anti-slop](https://github.com/prathameshagrawal/design-anti-slop) |
+| **impeccable** | 🔍 Self-Review & Audit | Design vocabulary for coding agents to steer, critique, audit, and catch AI slop before shipping. | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) |
+| **UI/UX Pro Max Skill** | 🧭 UX Rules | AI skill delivering structured UI/UX design intelligence and rules across platforms. | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
+| **taste-skill** | 🎯 Landing Pages | Agent skills adding art direction, reference images, and browser checks instead of generic AI landing pages. | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) |
+| **no-slop-ui** | 📋 Dashboards | Frontend design and review skill for Codex, Claude Code, OpenClaw, and Cursor to catch buried actions and hard-to-scan tables. | [LeoStehlik/no-slop-ui](https://github.com/LeoStehlik/no-slop-ui) |
+| **Anthropic Skills** | 🏛️ Official Agent Skills | Anthropic's official public repository of Agent Skills. | [anthropics/skills](https://github.com/anthropics/skills) |
+| **no-slop-design** | 🎨 Moodboard First | Design skill built around research, a real moodboard, design tokens, and platform rules so output avoids AI clichés. | [agshinrajabov/no-slop-design](https://github.com/agshinrajabov/no-slop-design) |
+| **Hallmark** | 🏷️ Brand Pages | Anti-AI-slop design skill for Claude Code, Cursor, and Codex aimed at distinctive brand pages. | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) |
+| **Emil Kowalski Skills** | 🎞️ Motion Polish | Curated skills for designers and engineers focused on UI craft and motion polish. | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
