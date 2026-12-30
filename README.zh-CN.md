@@ -17,6 +17,7 @@
 | 项目 | 分类 | 亮点 | 仓库 |
 | :--- | :--- | :--- | :--- |
 | **Radix Primitives** | 🧱 企业级交互组件 | 无样式、高无障碍标准的底层 UI 组件库，适合构建高质量设计系统与企业级 Web 应用 | [radix-ui/primitives](https://github.com/radix-ui/primitives) |
+| **affectUI** | 🧩 React 与 AI Agent 组件 | 300+ 高质感 React 组件（涵盖 Agent 树、工具调用、Trace、交接与审批等场景），单文件独立设计，支持 shadcn 或 MCP 安装 | [flohoeller/affectui](https://github.com/flohoeller/affectui) |
 | **Magic UI** | 🪄 高级 UI 动效 / 微交互组件 | 复制按钮、进度条与高级 UI 动效组件齐备，开箱即用、可直接复制集成 | [magicuidesign/magicui](https://github.com/magicuidesign/magicui) |
 | **Animate UI** | 🔘 开关与按钮 | 自带开关回弹和等待完成态，图标稳稳居中 | [imskyleen/animate-ui](https://github.com/imskyleen/animate-ui) |
 | **React Bits** | ✨ 文字与背景 | 标题逐字入场配低速动态底图，清晰不抢戏 | [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) |
