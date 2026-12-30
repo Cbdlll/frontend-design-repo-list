@@ -2,7 +2,7 @@
 
 [English](./README.md) | **中文**
 
-精选前端设计、UI 组件、动效、交互与数据可视化开源仓库合集。
+精选前端设计、UI 组件、动效、交互、数据可视化与 AI 设计技能开源仓库合集。
 
 ## 动效与动画引擎
 
@@ -38,3 +38,17 @@
 | 项目 | 分类 | 亮点 | 仓库 |
 | :--- | :--- | :--- | :--- |
 | **Apache ECharts** | 📊 数据可视化 | 功能强大的浏览器端交互式图表与数据可视化库 | [apache/echarts](https://github.com/apache/echarts) |
+
+## AI 设计技能与反 AI 味规范
+
+| 项目 | 分类 | 亮点 | 仓库 |
+| :--- | :--- | :--- | :--- |
+| **design-anti-slop** | 📐 布局结构 | 专注版式与布局结构的 Claude Skill，避免 AI 生成页面千篇一律 | [prathameshagrawal/design-anti-slop](https://github.com/prathameshagrawal/design-anti-slop) |
+| **impeccable** | 🔍 设计自检与审查 | 面向编程 Agent 的设计词表与审查工作流，支持 critique/audit，上线前拦截 AI 味 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) |
+| **UI/UX Pro Max Skill** | 🧭 UX 规范 | 面向多平台的 AI UI/UX 设计智能与交互规范 Skill | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
+| **taste-skill** | 🎯 落地页 | 通过艺术指导、参考图与浏览器检查赋予 Agent 审美，摆脱模板化 AI 落地页 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) |
+| **no-slop-ui** | 📋 仪表盘与后台 | 面向 Codex / Claude Code / OpenClaw / Cursor 的前端设计审查 Skill，识别被埋没的操作与难扫描表格 | [LeoStehlik/no-slop-ui](https://github.com/LeoStehlik/no-slop-ui) |
+| **Anthropic Skills** | 🏛️ 官方技能库 | Anthropic 官方开源的 Agent Skills 仓库 | [anthropics/skills](https://github.com/anthropics/skills) |
+| **no-slop-design** | 🎨 情绪板优先 | 强调先做调研、真实 Moodboard、Design Tokens 与平台规范，避免产出廉价 AI 感设计 | [agshinrajabov/no-slop-design](https://github.com/agshinrajabov/no-slop-design) |
+| **Hallmark** | 🏷️ 品牌页 | 面向 Claude Code、Cursor 与 Codex 的反 AI 味设计 Skill，打造有辨识度的品牌页 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) |
+| **Emil Kowalski Skills** | 🎞️ 动效打磨 | 面向设计师与工程师的精选 Agent Skills，聚焦界面细节与动效打磨 | [emilkowalski/skills](https://github.com/emilkowalski/skills) |
