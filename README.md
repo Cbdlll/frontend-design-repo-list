@@ -2,7 +2,7 @@
 
 **English** | [中文](./README.zh-CN.md)
 
-A curated list of 44 open-source repositories covering frontend UI components, animation & motion, interactions, 3D/WebGL, typography & visual assets, data visualization, AI design skills, and design-to-code tools.
+A curated list of 42 open-source repositories covering frontend UI components, animation & motion, interactions, 3D/WebGL, typography & visual assets, data visualization, and AI design skills.
 
 ## Contents
 
@@ -12,8 +12,7 @@ A curated list of 44 open-source repositories covering frontend UI components, a
 - [3D, WebGL & Scene Tools](#3d-webgl--scene-tools) (3)
 - [Typography, Colors, Patterns & Icons](#typography-colors-patterns--icons) (7)
 - [Data Visualization](#data-visualization) (1)
-- [AI Design & Motion Skills](#ai-design--motion-skills) (12)
-- [Design Agents & Design-to-Code Tools](#design-agents--design-to-code-tools) (3)
+- [AI Design & Motion Skills](#ai-design--motion-skills) (13)
 
 ## UI Components & Visual Effects
 
@@ -90,11 +89,4 @@ A curated list of 44 open-source repositories covering frontend UI components, a
 | **motion-skills** | 🎬 Motion Graphics & Video | 56 open-source skills teaching AI agents to produce motion graphics, kinetic typography, WebGL, and videos. | [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) |
 | **scroll-craft** | 📜 Scroll-Driven Sites | Agent skill for crafting premium, immersive, scroll-driven websites. | [nateherkai/scroll-craft](https://github.com/nateherkai/scroll-craft) |
 | **animate** | 🎵 Beat-Synced Procedural Animation | Procedural animation in any style for Claude Code, synced on the beat to your music. | [cth9191/animate](https://github.com/cth9191/animate) |
-
-## Design Agents & Design-to-Code Tools
-
-| Project | Category | Highlights | Repository |
-| :--- | :--- | :--- | :--- |
-| **Superdesign** | 🤖 Product Design Agent | Open-source AI product design agent. | [superdesigndev/superdesign](https://github.com/superdesigndev/superdesign) |
-| **Figma to Code** | 🔄 Design-to-Code | Convert Figma designs into responsive HTML, Tailwind, Flutter, or SwiftUI code. | [bernaferrari/FigmaToCode](https://github.com/bernaferrari/FigmaToCode) |
-| **App Store Screenshots** | 📱 AI App Store Assets | End-to-end App Store screenshot generation powered by AI. | [ParthJadhav/app-store-screenshots](https://github.com/ParthJadhav/app-store-screenshots) |
+| **App Store Screenshots** | 📱 App Store Screenshot Skill | Agent skill that scaffolds a Next.js connected-canvas editor to generate and export App Store & Google Play marketing screenshots. | [ParthJadhav/app-store-screenshots](https://github.com/ParthJadhav/app-store-screenshots) |
