@@ -2,17 +2,18 @@
 
 [English](./README.md) | **中文**
 
-精选 42 个前端设计开源仓库，涵盖 UI 组件、动效引擎、专项交互、3D 与 WebGL、字体配色素材、数据可视化与 AI 设计技能。
+精选 41 个前端设计开源仓库，清晰划分为 **前端库与设计素材（27）** 和 **AI Agent 技能（14）** 两大部分。
 
 ## 目录
 
-- [UI 组件与视觉动效](#ui-组件与视觉动效)（10）
-- [动效与动画引擎](#动效与动画引擎)（4）
-- [专项交互组件](#专项交互组件)（4）
-- [3D 与 WebGL 场景工具](#3d-与-webgl-场景工具)（3）
-- [字体、配色、背景与图标](#字体配色背景与图标)（7）
-- [数据可视化](#数据可视化)（1）
-- [AI 设计与动效技能](#ai-设计与动效技能)（13）
+- **前端库与设计素材（27）**
+  - [UI 组件与视觉动效](#ui-组件与视觉动效)（11）
+  - [专项交互组件](#专项交互组件)（4）
+  - [动效与动画引擎](#动效与动画引擎)（4）
+  - [数据可视化](#数据可视化)（1）
+  - [字体、配色、背景与图标](#字体配色背景与图标)（7）
+- **AI 编程智能体技能（14）**
+  - [AI Agent 技能](#ai-agent-技能)（14）
 
 ## UI 组件与视觉动效
 
@@ -26,17 +27,9 @@
 | **Animate UI** | 🔘 开关与按钮 | 自带开关回弹和等待完成态，图标稳稳居中 | [imskyleen/animate-ui](https://github.com/imskyleen/animate-ui) |
 | **React Bits** | ✨ 文字与背景 | 标题逐字入场配低速动态底图，清晰不抢戏 | [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) |
 | **Canvas UI** | 🖼️ HTML + WebGL | 在真正的 HTML 元素之上直接运行 WebGL 视觉效果的创意组件库（支持 React / Vue / Svelte / 原生） | [DavidHDev/canvas-ui](https://github.com/DavidHDev/canvas-ui) |
+| **ThreeUI** | 🧊 实时 Three.js 组件 | 可交互的实时 Three.js 组件目录，附完整开源源码 | [MengTo/threeui](https://github.com/MengTo/threeui) |
 | **Liquid Glass React** | 🧊 液态玻璃 | 透镜边缘弯折文字，一秒拉出苹果液态质感 | [rdev/liquid-glass-react](https://github.com/rdev/liquid-glass-react) |
 | **NumberFlow** | 🔢 数字滚动 | 进度环数字逐位滚动切换，百分号稳稳对齐 | [barvian/number-flow](https://github.com/barvian/number-flow) |
-
-## 动效与动画引擎
-
-| 项目 | 分类 | 亮点 | 仓库 |
-| :--- | :--- | :--- | :--- |
-| **Motion** | ⚡ 专业动画引擎 / 弹簧与布局 | 面向 React 与 JavaScript 的现代动画库，面板改宽时相邻元素平滑让位，告别生硬跳变 | [motiondivision/motion](https://github.com/motiondivision/motion) |
-| **Anime.js** | 🎬 创意动画引擎 | 轻量强大的 JavaScript 创意动画引擎，支持 CSS、SVG、DOM 属性与复杂时间轴编排 | [juliangarnier/anime](https://github.com/juliangarnier/anime) |
-| **Morphicons** | 🔀 弹簧图标变形 | 借助弹簧物理将任意线条图标平滑变形为任意其他图标，零依赖、gzip 约 7 KB | [guillermolg00/morphicons](https://github.com/guillermolg00/morphicons) |
-| **Bézier Easing** | 📈 贝塞尔缓动 | 调两个曲线控制点，精准拿捏起步减速节奏 | [gre/bezier-easing](https://github.com/gre/bezier-easing) |
 
 ## 专项交互组件
 
@@ -47,13 +40,20 @@
 | **cmdk** | ⌘ 全局命令面板 | 快速、无样式、可组合的 React 全局命令面板（`⌘K`）组件 | [dip/cmdk](https://github.com/dip/cmdk) |
 | **react-toggle-dark-mode** | 🌗 动态主题切换 | 丝滑的 React 明暗主题动态切换按钮组件 | [JoseRFelix/react-toggle-dark-mode](https://github.com/JoseRFelix/react-toggle-dark-mode) |
 
-## 3D 与 WebGL 场景工具
+## 动效与动画引擎
 
 | 项目 | 分类 | 亮点 | 仓库 |
 | :--- | :--- | :--- | :--- |
-| **ThreeUI** | 🧊 实时 Three.js 组件 | 可交互的实时 Three.js 组件目录，附完整开源源码 | [MengTo/threeui](https://github.com/MengTo/threeui) |
-| **CozyClay** | 🎥 浏览器 3D 场景编辑 | 在浏览器中搭建 Three.js 场景、摆放角色姿势并规划镜头运动（内置 MCP Server） | [HaD0Yun/CozyClay](https://github.com/HaD0Yun/CozyClay) |
-| **3dviz-pro-max** | 🌐 AI 3D 场景技能 | 将一个想法转化为 Three.js 或 Blender 3D 可视化场景的 Agent Skill | [viettranx/3dviz-pro-max](https://github.com/viettranx/3dviz-pro-max) |
+| **Motion** | ⚡ 专业动画引擎 / 弹簧与布局 | 面向 React 与 JavaScript 的现代动画库，面板改宽时相邻元素平滑让位，告别生硬跳变 | [motiondivision/motion](https://github.com/motiondivision/motion) |
+| **Anime.js** | 🎬 创意动画引擎 | 轻量强大的 JavaScript 创意动画引擎，支持 CSS、SVG、DOM 属性与复杂时间轴编排 | [juliangarnier/anime](https://github.com/juliangarnier/anime) |
+| **Morphicons** | 🔀 弹簧图标变形 | 借助弹簧物理将任意线条图标平滑变形为任意其他图标，零依赖、gzip 约 7 KB | [guillermolg00/morphicons](https://github.com/guillermolg00/morphicons) |
+| **Bézier Easing** | 📈 贝塞尔缓动 | 调两个曲线控制点，精准拿捏起步减速节奏 | [gre/bezier-easing](https://github.com/gre/bezier-easing) |
+
+## 数据可视化
+
+| 项目 | 分类 | 亮点 | 仓库 |
+| :--- | :--- | :--- | :--- |
+| **Apache ECharts** | 📊 数据可视化 | 功能强大的浏览器端交互式图表与数据可视化库 | [apache/echarts](https://github.com/apache/echarts) |
 
 ## 字体、配色、背景与图标
 
@@ -67,15 +67,11 @@
 | **Pattern Craft** | 🕸️ 背景图案与渐变 | 复制粘贴即可使用的现代 CSS / Tailwind 背景纹理与渐变集合 | [megh-bari/pattern-craft](https://github.com/megh-bari/pattern-craft) |
 | **Fluent Emoji** | 😊 开源 3D 表情 | 微软开源的友好现代风格 3D 表情符号集合 | [microsoft/fluentui-emoji](https://github.com/microsoft/fluentui-emoji) |
 
-## 数据可视化
+## AI Agent 技能
 
-| 项目 | 分类 | 亮点 | 仓库 |
-| :--- | :--- | :--- | :--- |
-| **Apache ECharts** | 📊 数据可视化 | 功能强大的浏览器端交互式图表与数据可视化库 | [apache/echarts](https://github.com/apache/echarts) |
+适用于 Claude Code、Codex、Cursor 等编程智能体的 `SKILL.md` / 插件包，涵盖界面审美规范、反 AI 味自检、动效、滚动交互、3D 场景与商店截图生成。
 
-## AI 设计与动效技能
-
-| 项目 | 分类 | 亮点 | 仓库 |
+| 项目 | 侧重点 | 亮点 | 仓库 |
 | :--- | :--- | :--- | :--- |
 | **Anthropic Skills** | 🏛️ 官方技能库 | Anthropic 官方开源的 Agent Skills 仓库 | [anthropics/skills](https://github.com/anthropics/skills) |
 | **impeccable** | 🔍 设计自检与审查 | 面向编程 Agent 的设计词表与审查工作流，支持 critique/audit，上线前拦截 AI 味 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) |
@@ -89,4 +85,5 @@
 | **motion-skills** | 🎬 动态图形与视频 | 56 项开源 Agent 技能，教智能体制作动态图形、动态排版、WebGL 与视频 | [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) |
 | **scroll-craft** | 📜 滚动驱动网站 | 由智能体打造高端、沉浸式滚动驱动网站的 Agent Skill | [nateherkai/scroll-craft](https://github.com/nateherkai/scroll-craft) |
 | **animate** | 🎵 节拍同步程序化动画 | 面向 Claude Code 的任意风格程序化动画，可按节拍与音乐精准同步 | [cth9191/animate](https://github.com/cth9191/animate) |
-| **App Store Screenshots** | 📱 应用商店截图技能 | Agent Skill，由编程智能体生成 Next.js 连贯画布编辑器，用于制作并导出 App Store / Google Play 宣传截图 | [ParthJadhav/app-store-screenshots](https://github.com/ParthJadhav/app-store-screenshots) |
+| **3dviz-pro-max** | 🌐 3D 场景可视化 | 将一个想法转化为 Three.js 或 Blender 3D 可视化场景的 Agent Skill | [viettranx/3dviz-pro-max](https://github.com/viettranx/3dviz-pro-max) |
+| **App Store Screenshots** | 📱 应用商店截图 | 由编程智能体生成 Next.js 连贯画布编辑器，用于制作并导出 App Store / Google Play 宣传截图的 Skill | [ParthJadhav/app-store-screenshots](https://github.com/ParthJadhav/app-store-screenshots) |
